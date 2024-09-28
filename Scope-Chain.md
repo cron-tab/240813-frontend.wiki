@@ -25,3 +25,16 @@ function outer() {
 }
 
 outer();
+```
+
+graph TD
+    A[Global Scope 전역 스코프]
+    A --> B[Function Scope: outer 함수 스코프]
+    B --> C[Function Scope: inner 함수 스코프]
+    
+    A --> a_var[변수 a (전역 변수)]
+    B --> b_var[변수 b (outer 함수)]
+    C --> c_var[변수 c (inner 함수)]
+    C --> B
+    B --> A
+```
