@@ -30,6 +30,10 @@ graph TD
     C --> F[Outer Environment Reference 외부 환경 참조]
 
 
+***
+
+
+
 # 실행 컨텍스트의 생성과 실행 과정 (Creation and Execution Phases)
 
 ## 개요
