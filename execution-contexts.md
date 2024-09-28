@@ -28,7 +28,7 @@ graph TD
     
     C --> E[Environment Record 환경 레코드]
     C --> F[Outer Environment Reference 외부 환경 참조]
-
+```
 
 ***
 
@@ -78,3 +78,4 @@ flowchart TD
     A --> F[Execution Phase 실행 단계]
     F --> G[Initialization 초기화]
     F --> H[Code Execution 코드 실행]
+```
