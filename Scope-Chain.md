@@ -26,7 +26,7 @@ function outer() {
 
 outer();
 ```
-
+```mermaid
 graph TD
     A[Global Scope 전역 스코프]
     A --> B[Function Scope: outer 함수 스코프]
