@@ -32,8 +32,6 @@ graph TD
 
 ***
 
-
-
 # 실행 컨텍스트의 생성과 실행 과정 (Creation and Execution Phases)
 
 ## 개요
@@ -70,7 +68,7 @@ graph TD
 ## 실행 컨텍스트 생성과 실행 과정의 다이어그램
 ```mermaid
 flowchart TD
-    A[Execution Context 생성 실행 컨텍스트 생성] --> B[Creation Phase 생성 단계]
+    A[Execution Context 생성] --> B[Creation Phase 생성 단계]
     B --> C[Hoisting 호이스팅]
     B --> D[Lexical Environment Setup 렉시컬 환경 설정]
     B --> E[This Binding 설정]
@@ -78,4 +76,3 @@ flowchart TD
     A --> F[Execution Phase 실행 단계]
     F --> G[Initialization 초기화]
     F --> H[Code Execution 코드 실행]
-```
